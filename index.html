@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Veritas University Orientation Portal</title>
+</head>
+<body>
+
+    <h2>Veritas University Orientation Portal</h2>
+
+    <form>
+
+        <fieldset>
+            <legend>Student Orientation Registration Form</legend>
+
+            <!-- Task 2: Full Name and Matric Number -->
+            <label for="fullname">Full Name:</label>
+            <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required>
+            <br><br>
+
+            <label for="matric">Matriculation Number:</label>
+            <input type="text" id="matric" name="matric" placeholder="Enter your matric number" required>
+            <br><br>
+
+            <!-- Task 3: Email Input -->
+            <label for="email">Email Address:</label>
+            <input type="email" id="email" name="email" placeholder="Enter your email" required>
+            <br><br>
+
+            <!-- Task 4: Number Input -->
+            <label for="age">Age:</label>
+            <input type="number" id="age" name="age" placeholder="Enter your age" required>
+            <br><br>
+
+            <!-- Task 5: Radio Buttons (Gender) -->
+            <p>Gender:</p>
+
+            <input type="radio" id="male" name="gender" value="Male" required>
+            <label for="male">Male</label>
+
+            <input type="radio" id="female" name="gender" value="Female" required>
+            <label for="female">Female</label>
+
+            <br><br>
+
+            <!-- Task 7: Date Input -->
+            <label for="dob">Date of Birth:</label>
+            <input type="date" id="dob" name="dob" required>
+            <br><br>
+
+            <!-- Task 9: Dropdown List (Faculty) -->
+            <label for="faculty">Faculty:</label>
+            <select id="faculty" name="faculty" required>
+                <option value="">--Select Faculty--</option>
+                <option value="science">Science</option>
+                <option value="arts">Arts</option>
+                <option value="management">Management Sciences</option>
+            </select>
+
+            <br><br>
+
+            <!-- Task 6: Checkboxes (Documents Submitted) -->
+            <p>Documents Submitted:</p>
+
+            <input type="checkbox" id="admission" name="docs" value="Admission Letter">
+            <label for="admission">Admission Letter</label>
+
+            <input type="checkbox" id="receipt" name="docs" value="Payment Receipt">
+            <label for="receipt">Payment Receipt</label>
+
+            <input type="checkbox" id="idcard" name="docs" value="School ID Card">
+            <label for="idcard">School ID Card</label>
+
+            <br><br>
+
+            <!-- Task 8: File Upload -->
+            <label for="passport">Upload Passport Photograph:</label>
+            <input type="file" id="passport" name="passport" required>
+
+            <br><br>
+
+            <!-- Task 10: Text Area -->
+            <label for="message">Additional Comments / Questions:</label>
+            <br>
+            <textarea id="message" name="message" rows="4" cols="40" placeholder="Enter additional information here..."></textarea>
+
+            <br><br>
+
+            <!-- Task 12: Submit and Reset -->
+            <input type="submit" value="Submit">
+            <input type="reset" value="Reset">
+
+        </fieldset>
+
+    </form>
+
+</body>
+</html>
